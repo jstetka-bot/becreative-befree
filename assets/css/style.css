@@ -56,7 +56,7 @@ html, body {
 
 .center-block {
   width: 100%;
-  max-width: 860px;
+  max-width: 960px;
   padding: 2rem 1.5rem 2.75rem;
   display: flex;
   flex-direction: column;
@@ -97,18 +97,26 @@ html, body {
 
 .center-logo-wrap {
   width: 100%;
-  max-width: 580px;
+  max-width: 680px;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
+.center-logo-wrap a {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  text-decoration: none;
+}
+
 .center-logo-wrap img {
   width: 100%;
-  max-width: 540px;
+  max-width: 640px;
   height: auto;
   display: block;
-  filter: drop-shadow(8px 8px 0px rgba(0, 0, 0, 0.35));
+  filter: none;
+  box-shadow: none;
   transition: transform 0.25s ease;
 }
 
