@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BE CREATIVE BE FREE — Coming Soon</title>
-  <meta name="description" content="Be Creative Be Free. Urban, graffiti, skate, hip hop. Fai il primo passo, crea senza paura del giudizio, vivi libero." />
+  <meta name="description" content="Be Creative Be Free. Urban, graffiti, skate, hip hop. Take the first step, create without fear of judgment, live free." />
   <link rel="icon" type="image/svg+xml" href="assets/img/risorsa-4-badge.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,17 +14,14 @@
 <body>
   <div class="grain-overlay" aria-hidden="true"></div>
 
-  <!-- Top Status Pill -->
-  <div class="top-bar">
-    <div class="status-pill">
-      <span class="status-dot"></span>
-      <span>Work in Progress // Coming Soon</span>
-    </div>
-  </div>
+  <div class="page-stack">
+    <!-- Single Centered Column Block -->
+    <main class="center-block">
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        <span>Work in Progress // Coming Soon</span>
+      </div>
 
-  <!-- Main Content -->
-  <main>
-    <section class="hero-section">
       <div class="center-logo-wrap">
         <a href="#" aria-label="Be Creative Be Free Home">
           <img src="assets/img/risorsa-1-logo.svg" alt="Be Creative Be Free Logo" />
@@ -32,58 +29,60 @@
       </div>
 
       <span class="kicker-tag">Urban // Graffiti // Skate // Hip Hop</span>
-      <h1 class="hero-title">
-        Fai il primo passo.<br />
-        <span class="highlight-black">Crea senza paura.</span>
-      </h1>
-      <p class="hero-subtitle">
-        Il piacere puro di esprimersi senza filtri e senza paura del giudizio.
-        Stiamo costruendo uno spazio libero per chi vive la strada, l'arte e la creatività come scelta di vita.
-      </p>
-    </section>
 
-    <!-- Full-Width Horizontal Urban Mural Strip -->
-    <section class="urban-strip-wrapper" aria-label="Fascia Urban Graffiti">
+      <h1 class="hero-title">
+        Take the first step.<br />
+        <span class="highlight-black">Create without fear.</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Pure joy in expressing yourself, free from judgment and hesitation.
+        We are building an open space for everyone who lives street culture, art, and raw creativity as a way of life.
+      </p>
+    </main>
+
+    <!-- Full-Width Horizontal Urban / Skate Strip -->
+    <section class="urban-strip-wrapper" aria-label="Urban Graffiti Strip">
       <div class="urban-strip-media">
-        <img src="assets/img/urban-mural.jpg" alt="Murale urban graffiti Be Creative Be Free" />
+        <img src="assets/img/urban-mural.jpg" alt="Be Creative Be Free Urban Graffiti Wall" />
         <div class="urban-strip-overlay">
-          <span class="stencil-badge">STREET ROOTS // ZERO FEAR</span>
+          <span class="stencil-badge">SKATE // GRAFFITI // HIP HOP // URBAN</span>
           <span class="stencil-quote">BE CREATIVE. BE FREE.</span>
         </div>
       </div>
     </section>
 
-    <!-- Notify / Waitlist Section -->
-    <section class="notify-section" aria-labelledby="notify-heading">
-      <div class="notify-card">
-        <h2 id="notify-heading">Resta sintonizzato sul lancio</h2>
+    <!-- Full-Width White Notify Block (100% Width) -->
+    <section class="notify-fullwidth" aria-labelledby="notify-heading">
+      <div class="notify-inner">
+        <h2 id="notify-heading">Stay tuned for the drop</h2>
         <p>
-          Lascia la tua email per sapere in anteprima quando il progetto sarà online. Zero spam, solo sostanza.
+          Drop your email to be the first to know when we go live. No noise, just real energy.
         </p>
         <form class="notify-form" id="notifyForm">
           <input
             type="email"
             id="notifyEmail"
             class="notify-input"
-            placeholder="La tua email..."
+            placeholder="Enter your email..."
             required
-            aria-label="Indirizzo email"
+            aria-label="Email address"
           />
-          <button type="submit" class="notify-btn">Avvisami</button>
+          <button type="submit" class="notify-btn">Notify Me</button>
         </form>
         <div id="notifyFeedback" class="notify-feedback" role="status" aria-live="polite"></div>
       </div>
     </section>
-  </main>
 
-  <!-- Minimal Footer -->
-  <footer class="site-footer">
-    <div>© 2026 BE CREATIVE BE FREE — ALL RIGHTS RESERVED.</div>
-    <nav class="footer-links" aria-label="Link rapidi">
-      <a href="mailto:info@becreativebefree.com">Contatti</a>
-      <a href="#notifyForm">Newsletter</a>
-    </nav>
-  </footer>
+    <!-- Minimal Footer -->
+    <footer class="site-footer">
+      <div>© 2026 BE CREATIVE BE FREE — ALL RIGHTS RESERVED.</div>
+      <nav class="footer-links" aria-label="Quick links">
+        <a href="mailto:info@becreativebefree.com">Contact</a>
+        <a href="#notifyForm">Updates</a>
+      </nav>
+    </footer>
+  </div>
 
   <script src="assets/js/main.js"></script>
 </body>

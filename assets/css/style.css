@@ -44,15 +44,25 @@ html, body {
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
 }
 
-/* Top Status Bar */
-.top-bar {
+/* Single Centered Column Stack */
+.page-stack {
   position: relative;
   z-index: 10;
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 1.5rem 1.5rem 0.5rem;
+  width: 100%;
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.center-block {
+  width: 100%;
+  max-width: 860px;
+  padding: 2rem 1.5rem 2.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.45rem;
 }
 
 .status-pill {
@@ -85,23 +95,9 @@ html, body {
   50% { opacity: 0.45; transform: scale(0.85); }
 }
 
-/* Main Centered Hero */
-.hero-section {
-  position: relative;
-  z-index: 10;
-  max-width: 960px;
-  margin: 0 auto;
-  padding: 2.25rem 1.5rem 3.25rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-}
-
 .center-logo-wrap {
   width: 100%;
   max-width: 580px;
-  margin-bottom: 2rem;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -130,18 +126,16 @@ html, body {
   background: var(--brand-white);
   color: var(--brand-red);
   padding: 0.38rem 0.95rem;
-  margin-bottom: 1.35rem;
   transform: rotate(-1deg);
 }
 
 .hero-title {
   font-family: var(--font-display);
-  font-size: clamp(2.6rem, 6.2vw, 4.8rem);
+  font-size: clamp(2.5rem, 6vw, 4.7rem);
   line-height: 0.98;
   letter-spacing: -0.03em;
   text-transform: uppercase;
   color: var(--brand-white);
-  margin-bottom: 1.4rem;
   text-shadow: 5px 5px 0px var(--brand-black);
 }
 
@@ -157,20 +151,18 @@ html, body {
 
 .hero-subtitle {
   font-size: clamp(1.08rem, 1.8vw, 1.3rem);
-  line-height: 1.58;
+  line-height: 1.6;
   max-width: 680px;
   color: rgba(255, 255, 255, 0.96);
   font-weight: 500;
 }
 
 /* ==========================================================================
-   HORIZONTAL URBAN MURAL STRIP (Fascia Orizzontale)
+   HORIZONTAL URBAN MURAL STRIP (100% Width)
    ========================================================================== */
 .urban-strip-wrapper {
   position: relative;
-  z-index: 10;
   width: 100%;
-  margin: 0.5rem 0 3.5rem;
   border-top: 4px solid var(--brand-black);
   border-bottom: 4px solid var(--brand-black);
   background-color: var(--brand-black);
@@ -239,47 +231,51 @@ html, body {
 }
 
 /* ==========================================================================
-   NOTIFY / STAY TUNED BOX
+   FULL-WIDTH WHITE NOTIFY BLOCK (100% Width)
    ========================================================================== */
-.notify-section {
-  position: relative;
-  z-index: 10;
-  max-width: 820px;
-  margin: 0 auto 4rem;
-  padding: 0 1.5rem;
-}
-
-.notify-card {
+.notify-fullwidth {
+  width: 100%;
   background-color: var(--brand-white);
   color: var(--brand-black);
-  border: 4px solid var(--brand-black);
-  padding: 2.25rem 2rem;
-  box-shadow: 12px 12px 0px var(--brand-black);
+  border-top: 4px solid var(--brand-black);
+  border-bottom: 4px solid var(--brand-black);
+  padding: 3rem 1.5rem;
+  display: flex;
+  justify-content: center;
 }
 
-.notify-card h2 {
+.notify-inner {
+  width: 100%;
+  max-width: 780px;
+  text-align: center;
+}
+
+.notify-inner h2 {
   font-family: var(--font-display);
-  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-size: clamp(1.6rem, 3.2vw, 2.4rem);
   text-transform: uppercase;
   letter-spacing: -0.02em;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.6rem;
 }
 
-.notify-card p {
-  font-size: 1rem;
+.notify-inner p {
+  font-size: 1.05rem;
   color: #262626;
-  margin-bottom: 1.5rem;
-  line-height: 1.5;
+  margin: 0 auto 1.65rem;
+  max-width: 580px;
+  line-height: 1.55;
 }
 
 .notify-form {
   display: flex;
   gap: 0.75rem;
+  justify-content: center;
   flex-wrap: wrap;
 }
 
 .notify-input {
-  flex: 1 1 260px;
+  flex: 1 1 280px;
+  max-width: 460px;
   padding: 0.95rem 1.15rem;
   font-family: var(--font-body);
   font-size: 1rem;
@@ -296,7 +292,7 @@ html, body {
 }
 
 .notify-btn {
-  padding: 0.95rem 1.85rem;
+  padding: 0.95rem 2rem;
   font-family: var(--font-display);
   font-size: 0.95rem;
   letter-spacing: 0.06em;
@@ -330,12 +326,9 @@ html, body {
 
 /* Footer */
 .site-footer {
-  position: relative;
-  z-index: 10;
+  width: 100%;
   max-width: 1280px;
-  margin: 0 auto;
   padding: 1.75rem 1.5rem 2.5rem;
-  border-top: 2px solid rgba(255, 255, 255, 0.28);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -367,15 +360,13 @@ html, body {
 @media (max-width: 540px) {
   .center-logo-wrap {
     max-width: 100%;
-    margin-bottom: 1.5rem;
   }
 
   .urban-strip-overlay {
     padding: 1rem;
   }
 
-  .notify-card {
-    padding: 1.5rem 1.25rem;
-    box-shadow: 7px 7px 0px var(--brand-black);
+  .notify-fullwidth {
+    padding: 2.25rem 1.25rem;
   }
 }

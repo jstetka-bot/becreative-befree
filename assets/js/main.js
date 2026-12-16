@@ -9,7 +9,6 @@ document.addEventListener('DOMContentLoaded', () => {
       const email = emailInput.value.trim();
       if (!email) return;
 
-      // Save locally & show immediate confirmation
       try {
         const saved = JSON.parse(localStorage.getItem('bcbf_waitlist') || '[]');
         if (!saved.includes(email)) {
@@ -20,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // Ignore storage restrictions
       }
 
-      feedback.textContent = `✓ SEI DENTRO! TI AVVISEREMO SU ${email.toUpperCase()} APPENA APRIAMO LE PORTE.`;
+      feedback.textContent = `✓ YOU'RE IN! WE'LL NOTIFY ${email.toUpperCase()} WHEN WE DROP.`;
       feedback.classList.add('visible');
       emailInput.value = '';
     });
