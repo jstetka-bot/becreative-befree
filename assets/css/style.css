@@ -97,7 +97,8 @@ html, body {
 
 .center-logo-wrap {
   width: 100%;
-  max-width: 680px;
+  max-width: 720px;
+  margin-inline: auto;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -107,16 +108,20 @@ html, body {
   width: 100%;
   display: flex;
   justify-content: center;
+  align-items: center;
   text-decoration: none;
 }
 
 .center-logo-wrap img {
   width: 100%;
-  max-width: 640px;
+  min-width: min(500px, 100%);
+  max-width: 680px;
   height: auto;
   display: block;
-  filter: none;
-  box-shadow: none;
+  margin-inline: auto;
+  filter: none !important;
+  box-shadow: none !important;
+  -webkit-filter: none !important;
   transition: transform 0.25s ease;
 }
 
@@ -134,6 +139,7 @@ html, body {
   background: var(--brand-white);
   color: var(--brand-red);
   padding: 0.38rem 0.95rem;
+  margin-inline: auto;
   transform: rotate(-1deg);
 }
 
@@ -144,6 +150,8 @@ html, body {
   letter-spacing: -0.03em;
   text-transform: uppercase;
   color: var(--brand-white);
+  margin-inline: auto;
+  text-align: center;
   text-shadow: 5px 5px 0px var(--brand-black);
 }
 
@@ -161,6 +169,8 @@ html, body {
   font-size: clamp(1.08rem, 1.8vw, 1.3rem);
   line-height: 1.6;
   max-width: 680px;
+  margin-inline: auto;
+  text-align: center;
   color: rgba(255, 255, 255, 0.96);
   font-weight: 500;
 }
@@ -255,7 +265,11 @@ html, body {
 .notify-inner {
   width: 100%;
   max-width: 780px;
+  margin-inline: auto;
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .notify-inner h2 {
@@ -264,6 +278,7 @@ html, body {
   text-transform: uppercase;
   letter-spacing: -0.02em;
   margin-bottom: 0.6rem;
+  text-align: center;
 }
 
 .notify-inner p {
@@ -272,12 +287,15 @@ html, body {
   margin: 0 auto 1.65rem;
   max-width: 580px;
   line-height: 1.55;
+  text-align: center;
 }
 
 .notify-form {
+  width: 100%;
   display: flex;
   gap: 0.75rem;
   justify-content: center;
+  align-items: center;
   flex-wrap: wrap;
 }
 
@@ -325,6 +343,7 @@ html, body {
   font-size: 0.85rem;
   font-weight: 700;
   color: #0B7A28;
+  text-align: center;
   display: none;
 }
 
@@ -335,19 +354,22 @@ html, body {
 /* Footer */
 .site-footer {
   width: 100%;
-  max-width: 1280px;
+  max-width: 960px;
+  margin-inline: auto;
   padding: 1.75rem 1.5rem 2.5rem;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 1rem;
+  justify-content: center;
+  text-align: center;
+  gap: 0.85rem;
   font-family: var(--font-mono);
   font-size: 0.8rem;
 }
 
 .footer-links {
   display: flex;
+  justify-content: center;
   gap: 1.25rem;
 }
 
