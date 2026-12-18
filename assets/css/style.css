@@ -25,6 +25,7 @@ html, body {
   color: var(--brand-white);
   font-family: var(--font-body);
   min-height: 100vh;
+  width: 100%;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
@@ -52,15 +53,18 @@ html, body {
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: flex-start;
 }
 
 .center-block {
   width: 100%;
   max-width: 960px;
+  margin: 0 auto;
   padding: 2rem 1.5rem 2.75rem;
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   text-align: center;
   gap: 1.45rem;
 }
@@ -68,6 +72,7 @@ html, body {
 .status-pill {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.55rem;
   background-color: var(--brand-black);
   color: var(--brand-white);
@@ -98,27 +103,29 @@ html, body {
 .center-logo-wrap {
   width: 100%;
   max-width: 720px;
-  margin-inline: auto;
+  margin: 50px auto;
+  padding: 0;
   display: flex;
   justify-content: center;
   align-items: center;
+  text-align: center;
 }
 
 .center-logo-wrap a {
-  width: 100%;
-  display: flex;
+  display: inline-flex;
   justify-content: center;
   align-items: center;
+  margin: 0 auto;
   text-decoration: none;
 }
 
 .center-logo-wrap img {
-  width: 100%;
-  min-width: min(500px, 100%);
-  max-width: 680px;
-  height: auto;
   display: block;
-  margin-inline: auto;
+  width: 520px;
+  min-width: 500px;
+  max-width: 92vw;
+  height: auto;
+  margin: 0 auto;
   filter: none !important;
   box-shadow: none !important;
   -webkit-filter: none !important;
@@ -139,18 +146,19 @@ html, body {
   background: var(--brand-white);
   color: var(--brand-red);
   padding: 0.38rem 0.95rem;
-  margin-inline: auto;
+  margin: 0 auto;
   transform: rotate(-1deg);
 }
 
 .hero-title {
+  width: 100%;
   font-family: var(--font-display);
   font-size: clamp(2.5rem, 6vw, 4.7rem);
   line-height: 0.98;
   letter-spacing: -0.03em;
   text-transform: uppercase;
   color: var(--brand-white);
-  margin-inline: auto;
+  margin: 0 auto;
   text-align: center;
   text-shadow: 5px 5px 0px var(--brand-black);
 }
@@ -166,10 +174,11 @@ html, body {
 }
 
 .hero-subtitle {
+  width: 100%;
   font-size: clamp(1.08rem, 1.8vw, 1.3rem);
   line-height: 1.6;
   max-width: 680px;
-  margin-inline: auto;
+  margin: 0 auto;
   text-align: center;
   color: rgba(255, 255, 255, 0.96);
   font-weight: 500;
@@ -265,7 +274,7 @@ html, body {
 .notify-inner {
   width: 100%;
   max-width: 780px;
-  margin-inline: auto;
+  margin: 0 auto;
   text-align: center;
   display: flex;
   flex-direction: column;
@@ -273,6 +282,7 @@ html, body {
 }
 
 .notify-inner h2 {
+  width: 100%;
   font-family: var(--font-display);
   font-size: clamp(1.6rem, 3.2vw, 2.4rem);
   text-transform: uppercase;
@@ -282,6 +292,7 @@ html, body {
 }
 
 .notify-inner p {
+  width: 100%;
   font-size: 1.05rem;
   color: #262626;
   margin: 0 auto 1.65rem;
@@ -338,6 +349,7 @@ html, body {
 }
 
 .notify-feedback {
+  width: 100%;
   margin-top: 1rem;
   font-family: var(--font-mono);
   font-size: 0.85rem;
@@ -355,7 +367,7 @@ html, body {
 .site-footer {
   width: 100%;
   max-width: 960px;
-  margin-inline: auto;
+  margin: 0 auto;
   padding: 1.75rem 1.5rem 2.5rem;
   display: flex;
   flex-direction: column;
@@ -388,7 +400,9 @@ html, body {
 }
 
 @media (max-width: 540px) {
-  .center-logo-wrap {
+  .center-logo-wrap img {
+    min-width: 0;
+    width: 100%;
     max-width: 100%;
   }
 
