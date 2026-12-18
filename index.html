@@ -9,7 +9,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/style.css?v=2" />
+  <style>
+    .urban-carousel { position: relative; width: 100%; height: clamp(240px, 34vw, 420px); overflow: hidden; background: #0A0A0A; }
+    .urban-carousel-track { display: flex; flex-wrap: nowrap; width: 100%; height: 100%; transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1); will-change: transform; }
+    .urban-slide { flex: 0 0 100%; width: 100%; height: 100%; overflow: hidden; }
+    .urban-slide img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+  </style>
 </head>
 <body>
   <div class="grain-overlay" aria-hidden="true"></div>
@@ -108,6 +114,6 @@
     </footer>
   </div>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=2"></script>
 </body>
 </html>
