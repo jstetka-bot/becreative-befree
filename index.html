@@ -41,13 +41,37 @@
       </p>
     </main>
 
-    <!-- Full-Width Horizontal Urban / Skate Strip -->
-    <section class="urban-strip-wrapper" aria-label="Urban Graffiti Strip">
-      <div class="urban-strip-media">
-        <img src="assets/img/urban-mural.jpg" alt="Be Creative Be Free Urban Graffiti Wall" />
+    <!-- Full-Width Horizontal Urban Sticker Carousel -->
+    <section class="urban-strip-wrapper" aria-label="Urban Sticker Carousel">
+      <div class="urban-carousel" id="urbanCarousel">
+        <div class="urban-carousel-track" id="urbanCarouselTrack">
+          <div class="urban-slide">
+            <img src="assets/img/sticker-slide-1.jpg" alt="Be Creative Be Free sticker close-up" />
+          </div>
+          <div class="urban-slide">
+            <img src="assets/img/sticker-slide-2.jpg" alt="Be Creative Be Free angled sticker" />
+          </div>
+          <div class="urban-slide">
+            <img src="assets/img/sticker-slide-3.jpg" alt="Be Creative Be Free sticker on street bin" />
+          </div>
+          <div class="urban-slide">
+            <img src="assets/img/sticker-slide-4.jpg" alt="Be Creative Be Free sticker on urban wall" />
+          </div>
+        </div>
+
+        <button type="button" class="carousel-arrow prev" id="carouselPrev" aria-label="Previous slide">&lsaquo;</button>
+        <button type="button" class="carousel-arrow next" id="carouselNext" aria-label="Next slide">&rsaquo;</button>
+
         <div class="urban-strip-overlay">
           <span class="stencil-badge">SKATE // GRAFFITI // HIP HOP // URBAN</span>
           <span class="stencil-quote">BE CREATIVE. BE FREE.</span>
+        </div>
+
+        <div class="carousel-dots" role="tablist" aria-label="Carousel slides">
+          <button type="button" class="carousel-dot active" aria-label="Slide 1"></button>
+          <button type="button" class="carousel-dot" aria-label="Slide 2"></button>
+          <button type="button" class="carousel-dot" aria-label="Slide 3"></button>
+          <button type="button" class="carousel-dot" aria-label="Slide 4"></button>
         </div>
       </div>
     </section>
